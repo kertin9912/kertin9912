@@ -1,0 +1,68 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070A12"/>
+      <stop offset="0.55" stop-color="#0D1021"/>
+      <stop offset="1" stop-color="#090817"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="215" y1="112" x2="815" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#28F0FF"/>
+      <stop offset="0.52" stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#FF4ECD"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientTransform="translate(1030 25) rotate(144) scale(520 350)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5FF" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleGlow" cx="0" cy="0" r="1" gradientTransform="translate(110 365) rotate(-28) scale(530 290)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#8CA2C8" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000" flood-opacity=".45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#cyanGlow)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#purpleGlow)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+
+  <g opacity=".75">
+    <circle cx="1080" cy="80" r="3" fill="#28F0FF">
+      <animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1032" cy="136" r="2" fill="#9B7BFF">
+      <animate attributeName="opacity" values="1;.25;1" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1123" cy="194" r="2.5" fill="#FF4ECD">
+      <animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M925 84h167l-47 48h92l-78 82h-156" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.5"/>
+    <path d="M988 243h122" stroke="#28F0FF" stroke-opacity=".3"/>
+    <path d="M1022 261h75" stroke="#FF4ECD" stroke-opacity=".24"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="72" y="58" width="790" height="244" rx="18" fill="#0B0E19" fill-opacity=".88" stroke="#A4B3D0" stroke-opacity=".18"/>
+    <path d="M72 104H862" stroke="#A4B3D0" stroke-opacity=".15"/>
+    <circle cx="101" cy="81" r="6" fill="#FF5F57"/>
+    <circle cx="123" cy="81" r="6" fill="#FEBB2E"/>
+    <circle cx="145" cy="81" r="6" fill="#28C840"/>
+    <text x="467" y="86" fill="#8A94AD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle">kertin@github: ~/profile</text>
+  </g>
+
+  <text x="112" y="150" fill="#28F0FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">$ whoami</text>
+  <text x="112" y="209" fill="url(#accent)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="52" font-weight="750" letter-spacing="1">KERTIN</text>
+  <text x="112" y="246" fill="#D9E2F2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17">Frontend Engineer  ·  AI Agent Builder  ·  Investor</text>
+  <text x="112" y="277" fill="#71809F" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">building fast interfaces and useful intelligent systems_</text>
+  <rect x="804" y="132" width="2" height="121" rx="1" fill="#28F0FF" filter="url(#blur)" opacity=".9"/>
+
+  <rect x=".75" y=".75" width="1198.5" height="358.5" rx="25.25" stroke="url(#accent)" stroke-opacity=".45" stroke-width="1.5"/>
+</svg>
