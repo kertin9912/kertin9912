@@ -33,6 +33,13 @@ const kertin = {
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">⚡ Zeact Market</h3>
+      <p>A real-time US equity dashboard powered by the IBKR Client Portal Web API and Zeact. It combines a broker-safe Node gateway, live top-of-book WebSocket data, symbol-scoped React subscriptions, and bounded Canvas price charts.</p>
+      <p align="center"><a href="https://github.com/kertin9912/zeact-market"><b>Explore Repository →</b></a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="22%"><b>2026 - Present</b></td>
     <td><b>Baidu · Software Engineer</b><br/>Currently working as a software engineer at Baidu.</td>
   </tr>
