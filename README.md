@@ -61,7 +61,7 @@ const kertin = {
     <td width="50%" valign="top">
       <h3 align="center">📈 Portfolio of Superinvestors</h3>
       <p>A live SEC 13F portfolio monitor built with Next.js and Cloudflare Workers. Follow the latest holdings and allocation changes of notable superinvestors.</p>
-      <p align="center"><a href="https://github.com/kertin9912/portfolio-of-superinvestors"><b>Explore Repository →</b></a></p>
+      <p align="center"><a href="https://github.com/kertin9912/portfolio-of-superinvestors"><b>Source</b></a> · <a href="https://portfolio-of-superinvestors.kkertin1214.workers.dev"><b>Live Demo</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">⚛️ Zeact</h3>
