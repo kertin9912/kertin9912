@@ -16,7 +16,7 @@
 
 ## `> hello_world`
 
-Hi, I'm **Kertin (Jin Ge)**, a frontend engineer and AI agent builder based in Shanghai.
+Hi, I'm **Kertin (Jin Ge)**, a frontend engineer and AI agent builder.
 
 I enjoy working on complex, real-time, highly interactive systems - from transaction flows and high-frequency livestream state to multi-session agent workspaces. I care about more than making a page work: the architecture should stay clear, state should remain reliable, performance should be predictable, and the final experience should feel simple.
 
@@ -33,8 +33,12 @@ const kertin = {
 
 <table>
   <tr>
-    <td width="22%"><b>2024 - 2026</b></td>
-    <td><b>Meituan · L6 Software Engineer</b><br/>Built frontend systems for medical-aesthetics private livestreaming across WeChat Mini Programs and SaaS, covering product shelves, details, checkout, and sharing flows. The platform supported over <b>RMB 1B</b> in livestream revenue. Worked on group-buying growth, real-time user-state consistency, and an AI agent workspace.</td>
+    <td width="22%"><b>2026 - Present</b></td>
+    <td><b>Baidu · Software Engineer</b><br/>Currently working as a software engineer at Baidu.</td>
+  </tr>
+  <tr>
+    <td><b>2024 - 2026</b></td>
+    <td><b>Meituan · Software Engineer</b><br/>Built frontend systems for medical-aesthetics private livestreaming across WeChat Mini Programs and SaaS, covering product shelves, details, checkout, and sharing flows. The platform supported over <b>RMB 1B</b> in livestream revenue. Worked on group-buying growth, real-time user-state consistency, and an AI agent workspace.</td>
   </tr>
   <tr>
     <td><b>2022 - 2023</b></td>
